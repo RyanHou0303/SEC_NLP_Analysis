@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+lxml
+polars
+pyarrow
+duckdb
+pandas
+PyYaml
+tqdm
+pydantic
